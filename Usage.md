@@ -1,4 +1,14 @@
-# Usage
+### Create command from the editor
+* Attach the 'DevConsole CommandCreator' component to the same object that is holding the 'DevConsole' component
+* Press the "Create Command" button:
+
+![Create Command button](http://i.imgur.com/nI6mXKE.png)
+* Fill out the form and press the "Create Command" button in the form:
+
+![Create Command form](http://i.imgur.com/ti9r3sh.png)
+* Attach the command to the object that is holding the 'DevConsole' component from "Add Component" -> "DevConsole\Commands\nameofcommand"
+* Edit the newly created script file
+
 ### Printing to console
 ```csharp
 DevConsole.Print("string to print");
